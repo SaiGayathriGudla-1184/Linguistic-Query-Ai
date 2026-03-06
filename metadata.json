@@ -1,0 +1,7 @@
+{
+  "name": "LinguistQuery AI",
+  "description": "A multilingual intelligent query system with voice support, PDF analysis, and database integration powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
